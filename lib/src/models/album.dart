@@ -12,11 +12,4 @@ class Album {
   factory Album.fromJson(Map<String, dynamic> json) => _$AlbumFromJson(json);
 
   Map<String, dynamic> toJson() => _$AlbumToJson(this);
-
-  // Map<String, Object?> toMap() => {
-  //   "id": id,
-  //   "name": name,
-  //   "endpoint": endpoint,
-  // };
-  // String toJson() => jsonEncode(toMap());
 }

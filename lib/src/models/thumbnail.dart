@@ -13,12 +13,4 @@ class Thumbnail {
       _$ThumbnailFromJson(json);
 
   Map<String, dynamic> toJson() => _$ThumbnailToJson(this);
-
-  // Map<String, dynamic> toMap() => {
-  //   "width": width,
-  //   "height": height,
-  //   "url": url,
-  // };
-
-  // String toJson() => jsonEncode(toMap());
 }

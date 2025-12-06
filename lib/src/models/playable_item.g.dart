@@ -37,16 +37,18 @@ Map<String, dynamic> _$PlayableItemToJson(PlayableItem instance) =>
       'id': instance.id,
       'title': instance.title,
       'subtitle': instance.subtitle,
-      'thumbnails': instance.thumbnails,
-      'artists': instance.artists,
+      'thumbnails': instance.thumbnails
+          .map((thumbnail) => thumbnail.toJson())
+          .toList(),
+      'artists': instance.artists.map((artist) => artist.toJson()).toList(),
       'endpoint': instance.endpoint,
       'radioEndpoint': instance.radioEndpoint,
       'shuffleEndpoint': instance.shuffleEndpoint,
       'isExplicit': instance.isExplicit,
       'provider': _$DataProviderEnumMap[instance.provider]!,
       'type': _$SectionItemTypeEnumMap[instance.type]!,
-      'album': instance.album,
-      'downloadItems': instance.downloadItems,
+      'album': instance.album?.toJson(),
+      'downloadItems': instance.downloadItems?.map((d) => d.toJson()).toList(),
     };
 
 const _$DataProviderEnumMap = {

@@ -13,6 +13,4 @@ class DownloadItem {
 
   Map<String, dynamic> toJson() => _$DownloadItemToJson(this);
 
-  // Map<String, Object> toMap() => {"quality": quality, "url": url};
-  // String toJson() => jsonEncode(toMap());
 }

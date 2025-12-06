@@ -12,11 +12,4 @@ class Artist {
   factory Artist.fromJson(Map<String, dynamic> json) => _$ArtistFromJson(json);
 
   Map<String, dynamic> toJson() => _$ArtistToJson(this);
-
-  // Map<String, Object?> toMap() => {
-  //   "id": id,
-  //   "name": name,
-  //   "endpoint": endpoint,
-  // };
-  // String toJson() => jsonEncode(toMap());
 }

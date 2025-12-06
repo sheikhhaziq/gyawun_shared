@@ -31,8 +31,10 @@ Map<String, dynamic> _$SectionItemToJson(SectionItem instance) =>
       'id': instance.id,
       'title': instance.title,
       'subtitle': instance.subtitle,
-      'thumbnails': instance.thumbnails,
-      'artists': instance.artists,
+      'thumbnails': instance.thumbnails
+          .map((thumbnail) => thumbnail.toJson())
+          .toList(),
+      'artists': instance.artists.map((artist) => artist.toJson()).toList(),
       'endpoint': instance.endpoint,
       'radioEndpoint': instance.radioEndpoint,
       'shuffleEndpoint': instance.shuffleEndpoint,
